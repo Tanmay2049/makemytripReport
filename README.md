@@ -14,11 +14,6 @@ Demo logins:
 
 > Data is stored in each visitor's browser (`localStorage`), so the website and the admin portal share bookings only within the same browser. The admin portal has a "Reset demo data" button.
 
-## Run locally
-Open `index.html` in Chrome/Edge/Firefox (double-click it), or serve the folder:
-```bash
-python -m http.server 8000     # then open http://localhost:8000
-```
 
 ## Features
 **Traveller:** register/login, search flights, hotels and buses (route/city + max price), book with quantity or nights, coupons `FIRST10` and `SAVE20`, pay by UPI / card / wallet (simulated), My Trips with pay-later and cancel (refund to wallet: flight 10% fee, bus 5%, hotel 20%).
